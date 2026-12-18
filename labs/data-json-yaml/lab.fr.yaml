@@ -4,3 +4,4 @@ description: |
   Construisez en Go un convertisseur déterministe pour des inventaires JSON
   et YAML. Normalisez dates et clés, rejetez les enregistrements invalides et
   ne laissez jamais de résultat partiel si une entrée est invalide.
+doc_url: https://www.stephane-robert.info/docs/developper/programmation/golang/configuration/
